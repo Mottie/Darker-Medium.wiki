@@ -27,4 +27,4 @@ Open the Extension options (all settings are stored):
 
 The usercss has the same style customizations as the extension. It does not have an "Enabled" setting as that is controlled by the Stylus extension.
 
-
+To find the current list of medium sites targeted by the usercss style, check the [`medium-sites.js` file](https://github.com/Mottie/Darker-Medium/blob/master/build/medium-sites.js). The regular expression at the bottom will target urls that have a `medium` subdomain, e.g. `https://medium.freecodecamp.org` and `https://medium.muz.li`.
